@@ -1,16 +1,17 @@
 # Nobel Prize in Economics Winners
 
-A comprehensive LaTeX reference book covering all Nobel Memorial Prize in Economic Sciences laureates from 1969 to 2026.
+A comprehensive LaTeX reference book by Chaman Singh Verma, covering the Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel from 1969 to 2026. The book uses “Nobel Prize in Economics” as a familiar short name for the award.
 
 ## Overview
 
-This book provides detailed entries for all 58 Nobel Memorial Prize in Economic Sciences awards and their 101 laureates through 2026, organized chronologically by year of award. Each chapter covers:
+This book provides entries for all 58 awards and their 101 laureates through 2026, organized chronologically by year. Each chapter covers:
 
 - **Laureates** - Full names and nationalities
 - **Reason for Award** - Prize citation or concise summary
 - **What They Did** - Summary of key contributions
 - **Impact on Economic Thinking** - How their work transformed the field
 - **Modern Perspectives** - Contemporary relevance and applications
+- **Selected References and Lecture Records** - Further reading and official award-year records
 
 ## Contents
 
@@ -24,8 +25,8 @@ This book provides detailed entries for all 58 Nobel Memorial Prize in Economic 
 
 - **Total awards/chapters:** 58
 - **Total laureates:** 101
-- **Pages:** 242
-- **PDF size:** approximately 580 KB
+- **Pages:** 255
+- **PDF size:** 670 KiB
 - **Language:** English
 - **Format:** LaTeX (book class)
 
@@ -54,7 +55,6 @@ This book provides detailed entries for all 58 Nobel Memorial Prize in Economic 
 ### Compile
 ```bash
 pdflatex nobel_economics.tex
-bibtex nobel_economics  # if citations added
 pdflatex nobel_economics.tex
 pdflatex nobel_economics.tex
 ```
@@ -64,10 +64,9 @@ pdflatex nobel_economics.tex
 
 ## Quality
 
-- **Compilation:** Clean (0 errors, 9 minor overfull warnings)
-- **Content:** Custom-written for each laureate
-- **Accuracy:** Prize names and citations checked against official Nobel Prize sources; biographical and analytical claims reviewed chapter by chapter
-- **Consistency:** Uniform structure across all chapters
+- **References:** Selected works and further reading are listed in each chapter; they are not exhaustive bibliographies.
+- **Coverage:** All award years from 1969 through 2026.
+- **Typesetting:** Recompile at least three times after source changes so contents page numbers settle.
 
 ## Related Projects
 
@@ -76,7 +75,7 @@ pdflatex nobel_economics.tex
 
 ## License
 
-© 2024 csv610. All rights reserved.
+© 2026 Chaman Singh Verma. All rights reserved.
 
 ---
 

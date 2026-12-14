@@ -4,6 +4,13 @@
 \usepackage{geometry}
 \usepackage{titlesec}
 \usepackage[hidelinks]{hyperref}
+\usepackage{emptypage}
+\hypersetup{
+  pdftitle={Nobel Prize in Economics Winners},
+  pdfauthor={Chaman Singh Verma},
+  pdfsubject={A guide to the laureates in economic sciences, 1969--2026},
+  pdfkeywords={economics, Nobel laureates, economic sciences}
+}
 
 \geometry{margin=1in}
 \setlength{\parindent}{0pt}
@@ -21,17 +28,35 @@
   {\normalfont\normalsize\bfseries}{}{0pt}{}
 
 \begin{document}
+\frontmatter
 
 \begin{titlepage}
     \centering
     \vspace*{\fill}
     {\Huge\textbf{Nobel Prize in Economics Winners}}\\[2cm]
     {\LARGE A Comprehensive Guide to Economic Laureates}\\[3cm]
+    {\Large Chaman Singh Verma}\\[1cm]
+    {\large 2026 Edition}
     \vspace*{\fill}
 \end{titlepage}
 
+\thispagestyle{empty}
+\noindent Copyright \copyright\ 2026 Chaman Singh Verma. All rights reserved.\par
+\vspace{1em}
+\noindent First edition, 2026.\par
+\vspace{1em}
+\noindent The formal name of the economics award is the \href{https://www.nobelprize.org/prizes/economic-sciences/}{Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel}. This book uses ``Nobel Prize in Economics'' as a familiar short form.\par
+\clearpage
+
+\chapter*{About This Book}
+\addcontentsline{toc}{chapter}{About This Book}
+This guide covers the awards in economic sciences from 1969 through 2026. Each chapter gives the award citation or a concise statement of its basis, an accessible account of the laureates' contributions, discussion of their influence, and modern context. The ``Modern Perspectives'' sections are interpretive summaries.\par
+
+The references at the end of each chapter are selected sources for its discussion and further reading, not exhaustive bibliographies. Lecture and ceremony notes link to the official Nobel Prize archive for the relevant award year.\par
+
+\setcounter{tocdepth}{0}
 \tableofcontents
-\newpage
+\mainmatter
 
 % Include all chapters from chapters folder
 \include{chapters/1969}
